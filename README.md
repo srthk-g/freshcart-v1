@@ -76,3 +76,13 @@ The `render.yaml` file is included for automatic configuration.
 │   └── api/               # API routes
 └── render.yaml            # Render.com config
 ```
+
+## Demo Login
+
+FreshCart v1 does not define a fixed seeded demo username or password. Create a customer account from the **Sign Up** page, then use those credentials on the **Login** page.
+
+- **Customer:** Register through the application; no default customer account is shipped.
+- **Delivery partner / manager:** No verified demo credentials are documented for this version. Do not assume an account exists.
+- **Payments:** Checkout uses simulated demo payments; no real payment is processed.
+
+Use fictional contact details and test orders only when demonstrating this project.
